@@ -59,6 +59,16 @@ useSeoMeta({
           />
           QR 변환
         </NuxtLink>
+        <NuxtLink
+          to="/vibe"
+          class="text-sm text-muted hover:text-default flex items-center gap-1.5"
+        >
+          <UIcon
+            name="i-lucide-sparkles"
+            class="size-4"
+          />
+          폰 코딩
+        </NuxtLink>
         <UColorModeButton />
       </template>
     </UHeader>

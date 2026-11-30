@@ -78,6 +78,10 @@ version: 'x.y.z+build'
 ## 작업 히스토리
 
 ### 2026-11-30
+- 앱 정리 시작(사용자: '돈 드는 AI는 가능하면 엑사원으로 + 이상한 부분 확인') — 작업은 전부 wowhit 밖. 엑사원 가능한 곳은 배치·공개 자료뿐(사진 보는 앱·사용자가 실시간으로 부르는 기능·개인 자료는 불가).
+  - bibleWay: '나만 씀, 채우기 먼저' → `batch/exaone_fill.py` + 사용자 서비스 `bibleway-fill`(동시 20, 시간당 약 190절)로 Supabase 공유 해설 31,103절을 엑사원으로 미리 채우는 중(많이 읽는 책 먼저). 세부는 bibleWay/CLAUDE.md.
+  - careWay: 복지 AI 분류 엑사원 먼저 → DeepSeek(실행당 60건), 시험 3건 거의 같음. 돌봄 자료 4,487건은 검색 없이 AI가 쓴 전화번호라 카카오 대조 12개 중 일치 0 — 카카오로 검증·교체할지 사용자 결정 대기.
+### 2026-11-30
 - 엑사원(K-EXAONE 2.5 무료 API) 검토 — 작업 대부분은 wowhit 밖: 나만 쓰는 채팅 https://exaone.wowhit.org(`~/dev/workspace/exaonechat`, 비밀번호 로그인·카카오 검색·링크 읽기·▶ 실행·🛠 프로젝트(Aider)), SSH `exaider`. 결론(사용자): 엑사원은 시간에 구애 안 받는 내 AI 배치에만, 폰서버 본판은 Claude Code(초보일수록 설명·자동 확인 필요).
 - `scripts/jjway/yt/translate.py`(반쯤, 아직 안 돌림): 영상 외국어 제목을 엑사원으로 미리 번역해 `tko`/`tkf`로 넣는 배치 — 12개씩 보내면 4분 무응답이라 5개씩·스트리밍으로 고친 뒤 refresh.sh에 붙일 것. 게임(`ytTr`)은 아직 tko를 안 읽음.
 

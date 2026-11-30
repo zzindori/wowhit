@@ -77,6 +77,10 @@ version: 'x.y.z+build'
 
 ## 작업 히스토리
 
+### 2026-11-30
+- 엑사원(K-EXAONE 2.5 무료 API) 검토 — 작업 대부분은 wowhit 밖: 나만 쓰는 채팅 https://exaone.wowhit.org(`~/dev/workspace/exaonechat`, 비밀번호 로그인·카카오 검색·링크 읽기·▶ 실행·🛠 프로젝트(Aider)), SSH `exaider`. 결론(사용자): 엑사원은 시간에 구애 안 받는 내 AI 배치에만, 폰서버 본판은 Claude Code(초보일수록 설명·자동 확인 필요).
+- `scripts/jjway/yt/translate.py`(반쯤, 아직 안 돌림): 영상 외국어 제목을 엑사원으로 미리 번역해 `tko`/`tkf`로 넣는 배치 — 12개씩 보내면 4분 무응답이라 5개씩·스트리밍으로 고친 뒤 refresh.sh에 붙일 것. 게임(`ytTr`)은 아직 tko를 안 읽음.
+
 ### 2026-11-27
 - 폰으로 바이브 코딩하기 소개 페이지 `/vibe`(app/pages/vibe.vue) — 헤더에 '폰 코딩' 메뉴 추가. 컨셉: '말로 얘기하면 앱이 뚝딱', 빈 서버를 폰 바이브 코딩 환경으로 세팅해 주는 서비스 홍보(쇼츠 광고 '바이브 코딩 쉽게 하자 → 세팅해 드립니다'와 짝). 채팅 목업·직접하면/세팅받으면 대비·되는것(게임·웹·Vue/앱)·비용(서버 6천~1.4만 + Claude Pro 3만)·4단계·FAQ. 구매 버튼은 '스마트스토어 준비 중'(주소 생기면 넣기). setup.sh 본문은 공개 안 하고 '자동으로 해 주는 일'만 설명.
   - 세팅 알맹이(깨끗한 setup.sh + 샘플 자료실 files_server.py)는 wowhit repo 밖 `~/dev/workspace/phonedev/dist/`에 둠(개인정보 없음, iwinv 2GB 서버에서 실제 동작 확인). 폰서버 전체 맥락은 `~/dev/workspace/phonedev/CLAUDE.md`.

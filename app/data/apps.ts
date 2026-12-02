@@ -225,7 +225,10 @@ export const apps: App[] = [
     longDescription: `공매 물건을 찾으러 매번 온비드 사이트에 들어가야 한다면 번거롭습니다.\n\nonbidWay는 공공데이터 API를 기반으로 부동산, 동산, 차량 공매 정보를 한곳에서 조회합니다. 실시간 데이터로 최신 공매 현황을 확인할 수 있습니다.\n\n관심 있는 물건은 찜해두고, 같은 물건의 여러 회차를 한눈에 비교할 수 있습니다.\n\n공매 정보를 손 안에서.`,
     api: ['공공데이터포털'],
     iconUrl: '/apps/onbidway/icon.png',
-    webUrl: 'https://onbidway.wowhit.org'
+    webUrl: 'https://onbidway.wowhit.org',
+    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/onbidway-v0.1.1.2/onbidway.apk',
+    version: '0.1.1+2',
+    storeReleased: false
   },
   {
     slug: 'pingway',

@@ -77,6 +77,9 @@ version: 'x.y.z+build'
 
 ## 작업 히스토리
 
+### 2026-12-03
+- 헤더 '폰 코딩' 메뉴를 https://vibe.wowhit.org 로(사용자 요청, 홈서버 미리보기 vibe-preview 8779), 예전 /vibe 주소는 nuxt.config routeRules로 vibe.wowhit.org에 넘김, Nuxt pages/vibe.vue 삭제. public/vibe/는 아직 커밋 안 함(공개 전 검증 대기).
+
 ### 2026-11-30
 - 앱 정리 시작(사용자: '돈 드는 AI는 가능하면 엑사원으로 + 이상한 부분 확인') — 작업은 전부 wowhit 밖. 엑사원 가능한 곳은 배치·공개 자료뿐(사진 보는 앱·사용자가 실시간으로 부르는 기능·개인 자료는 불가).
   - bibleWay: '나만 씀, 채우기 먼저' → `batch/exaone_fill.py` + 사용자 서비스 `bibleway-fill`(동시 20, 시간당 약 190절)로 Supabase 공유 해설 31,103절을 엑사원으로 미리 채우는 중(많이 읽는 책 먼저). 세부는 bibleWay/CLAUDE.md.

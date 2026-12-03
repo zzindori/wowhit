@@ -12,7 +12,8 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   routeRules: {
-    '/': { prerender: true }
+    '/': { prerender: true },
+    '/vibe': { redirect: 'https://vibe.wowhit.org' }
   },
 
   compatibilityDate: '2025-01-15',

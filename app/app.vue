@@ -59,8 +59,8 @@ useSeoMeta({
           />
           QR 변환
         </NuxtLink>
-        <NuxtLink
-          to="/vibe"
+        <a
+          href="https://vibe.wowhit.org"
           class="text-sm text-muted hover:text-default flex items-center gap-1.5"
         >
           <UIcon
@@ -68,7 +68,7 @@ useSeoMeta({
             class="size-4"
           />
           폰 코딩
-        </NuxtLink>
+        </a>
         <UColorModeButton />
       </template>
     </UHeader>

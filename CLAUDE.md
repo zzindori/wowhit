@@ -77,6 +77,12 @@ version: 'x.y.z+build'
 
 ## 작업 히스토리
 
+### 2026-12-08
+- careWay 점검(사용자: '괜찮은 아이디어인데 제대로 안 된 느낌') — 작업은 전부 wowhit 밖. 데이터 5,479건 + 앱 판정 코드로 부모님 예시 3명 시뮬: 대상 하나만 붙여 기초연금·맞춤돌봄·에너지바우처가 숨음, 1단계에 엉뚱한 것, 지자체 대부분 안 보임, 금액·서류·마감 전부 비어 있음 → 전부 손보기로.
+  - 돈 드는 AI 안 씀(사용자): careWay 배치 DeepSeek 대체 제거·엑사원만(careWay 06dd45c).
+  - **남는 몫 쓰기** `~/dev/workspace/leftover/`(CLAUDE.md): Claude 구독 주간 리셋(화 17:00) 전 월 22시부터 남는 몫으로 AI 일 처리, 텔레그램 시작·끝·[⏹ 멈추기](tgbot 91be756). 첫 일 careWay 분류 v2(여러 대상·금액·서류·시군구), 결과는 파일에만.
+  - 사용량 상태 줄 `~/.claude/statusline.py`(5h·주 %·리셋 시각).
+
 ### 2026-12-03
 - 헤더 '폰 코딩' 메뉴를 https://vibe.wowhit.org 로(사용자 요청, 홈서버 미리보기 vibe-preview 8779), 예전 /vibe 주소는 nuxt.config routeRules로 vibe.wowhit.org에 넘김, Nuxt pages/vibe.vue 삭제. public/vibe/는 아직 커밋 안 함(공개 전 검증 대기).
 

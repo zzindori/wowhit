@@ -156,9 +156,9 @@ export const apps: App[] = [
       '/apps/careway/careway_08.jpg'
     ],
     webUrl: 'https://careway.wowhit.org',
-    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/careway-v1.2.2.19/careWay.apk',
+    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/careway-v1.3.0.20/careWay.apk',
     pricingModel: 'free',
-    version: '1.2.2+19'
+    version: '1.3.0+20'
   },
   {
     slug: 'farmguide',

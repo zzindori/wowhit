@@ -15,7 +15,9 @@ useSeoMeta({
   title: 'wowhit',
   description: 'App · Web · Watch 앱 개발 포트폴리오',
   ogTitle: 'wowHit',
-  ogDescription: 'App · Web · Watch 앱 개발 포트폴리오'
+  ogDescription: 'App · Web · Watch 앱 개발 포트폴리오',
+  ogImage: 'https://wowhit.org/apps/ylcompany.png',
+  twitterCard: 'summary'
 })
 </script>
 

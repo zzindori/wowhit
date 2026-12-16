@@ -96,7 +96,7 @@ export const apps: App[] = [
     name: 'itNe',
     category: 'flutter',
     description: '냉장고 식재료 관리 + 남은 재료로만 AI 레시피 추천',
-    longDescription: `냉장고 문을 열고 "이걸로 뭘 만들지?" 고민한 적 있으신가요?\n\nitNe는 냉장고 속 식재료를 사진으로 찍으면 자동으로 인식하고 목록을 만들어줍니다. 그리고 남은 재료로만 만들 수 있는 레시피를 AI가 추천해줍니다.\n\n없는 재료를 사러 나가지 않아도 됩니다. 있는 것만으로 충분합니다.\n\n냉장고를 요리사로 만드는 앱.\n\n📸 식재료 자동 인식\nML Kit 기반 이미지 인식으로 식재료 사진을 찍으면 AI가 자동으로 무슨 재료인지 분류합니다. 양파, 당근, 애호박 같은 기본 채소부터 각종 양념과 소스류까지 폭넓게 인식합니다. 잘못 인식된 재료는 직접 수정할 수 있어 정확도를 계속 높여갈 수 있습니다.\n\n🗂 냉장고 목록 관리\n인식된 식재료는 카테고리(채소·과일·육류·해산물·유제품·양념·기타)별로 정리됩니다. 유통기한을 직접 입력하면 임박한 순서대로 정렬되며, 유통기한이 지난 재료는 자동으로 강조 표시됩니다. 소진한 재료는 스와이프로 빠르게 삭제할 수 있습니다.\n\n🍳 AI 레시피 추천\n현재 냉장고에 있는 재료만으로 만들 수 있는 요리를 Gemini AI가 추천합니다. 재료 소진 우선순위(유통기한 임박)를 반영하고, 한국식·중식·양식·일식 등 카테고리별 필터도 지원합니다. 각 레시피에는 조리 시간, 난이도, 필요 재료, 단계별 조리법이 포함됩니다.\n\n📱 크로스 플랫폼 지원\nAndroid APK 설치부터 웹 브라우저 접속까지 자유롭게 선택할 수 있습니다. 모든 데이터는 클라우드에 동기화되어 기기를 바꿔도 이어서 사용할 수 있습니다.\n\n💳 이용권\n무료 체험 후 네이버 스마트스토어에서 이용권을 구매하면 매일 일정 횟수의 레시피 생성 권한이 자정에 자동 충전됩니다. 미사용 횟수는 다음 날로 이월되지 않습니다.`,
+    longDescription: `냉장고 문을 열고 "이걸로 뭘 만들지?" 고민한 적 있으신가요?\n\nitNe는 냉장고 속 식재료를 사진으로 찍으면 자동으로 인식하고 목록을 만들어줍니다. 그리고 남은 재료로만 만들 수 있는 레시피를 AI가 추천해줍니다.\n\n없는 재료를 사러 나가지 않아도 됩니다. 있는 것만으로 충분합니다.\n\n냉장고를 요리사로 만드는 앱.\n\n📸 식재료 자동 인식\nML Kit 기반 이미지 인식으로 식재료 사진을 찍으면 AI가 자동으로 무슨 재료인지 분류합니다. 양파, 당근, 애호박 같은 기본 채소부터 각종 양념과 소스류까지 폭넓게 인식합니다. 잘못 인식된 재료는 직접 수정할 수 있어 정확도를 계속 높여갈 수 있습니다.\n\n🗂 냉장고 목록 관리\n인식된 식재료는 카테고리(채소·과일·육류·해산물·유제품·양념·기타)별로 정리됩니다. 유통기한을 직접 입력하면 임박한 순서대로 정렬되며, 유통기한이 지난 재료는 자동으로 강조 표시됩니다. 소진한 재료는 스와이프로 빠르게 삭제할 수 있습니다.\n\n🍳 AI 레시피 추천\n현재 냉장고에 있는 재료만으로 만들 수 있는 요리를 Gemini AI가 추천합니다. 재료 소진 우선순위(유통기한 임박)를 반영하고, 한국식·중식·양식·일식 등 카테고리별 필터도 지원합니다. 각 레시피에는 조리 시간, 난이도, 필요 재료, 단계별 조리법이 포함됩니다.\n\n📱 크로스 플랫폼 지원\nAndroid APK 설치부터 웹 브라우저 접속까지 자유롭게 선택할 수 있습니다. 데이터는 사용하는 기기(앱 또는 웹 브라우저)에 각각 저장됩니다.\n\n💳 이용권\n무료 체험 후 네이버 스마트스토어에서 이용권을 구매하면 매일 일정 횟수의 레시피 생성 권한이 자정에 자동 충전됩니다. 미사용 횟수는 다음 날로 이월되지 않습니다.`,
     api: ['Gemini', 'MLKit'],
     iconUrl: '/apps/itne/icon.png',
     screenshots: [
@@ -110,7 +110,7 @@ export const apps: App[] = [
     webUrl: 'https://itne.wowhit.org',
     apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/itne-v1.5.5.32/app-release.apk',
     purchaseUrl: 'https://smartstore.naver.com/wowhit/products/13644369839',
-    version: '1.5.6+33',
+    version: '1.5.5+32',
     platformNotice: '웹앱은 냉장고 데이터를 브라우저에만 저장합니다. iOS(Safari)는 7일간 미접속 시 데이터가 자동 삭제되니 반드시 "홈 화면에 추가"로 실행하세요. Android는 데이터 보존을 위해 APK 직접 설치를 권장합니다.'
   },
   {
@@ -210,7 +210,7 @@ export const apps: App[] = [
       '/apps/igomoya/igomoya_05.jpg',
       '/apps/igomoya/igomoya_06.jpg'
     ],
-    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/igomoya-v0.1.6.7/igoMoya.apk',
+    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/igomoya-v0.1.6.7/app-release.apk',
     webUrl: 'https://igomoya.wowhit.org',
     purchaseUrl: 'https://smartstore.naver.com/wowhit/products/13659737802',
     purchaseLabel: '크레딧 구매',

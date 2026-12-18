@@ -231,15 +231,6 @@ export const apps: App[] = [
     storeReleased: false
   },
   {
-    slug: 'pingway',
-    name: 'pingWay',
-    category: 'flutter',
-    description: '알림/메시지 앱',
-    longDescription: `받은 메일함은 넘치고, 캘린더는 정리되지 않은 채 하루가 지나갑니다.\n\npingWay는 Gmail과 Google Calendar를 AI로 연결합니다. Gemini가 받은 메일을 자동으로 분류하고, 중요한 일정을 정리해줍니다.\n\nFire기반 푸시 알림으로 중요한 소식을 놓치지 않습니다. 메일과 일정이 하나의 앱에서 AI 비서처럼 작동합니다.\n\n흩어진 알림을 하나로.`,
-    api: ['Gemini', 'Firebase', 'Gmail', 'Google Calendar'],
-    iconUrl: '/apps/pingway/icon.png'
-  },
-  {
     slug: 'talkway',
     name: 'talkWay',
     category: 'flutter',

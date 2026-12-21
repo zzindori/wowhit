@@ -86,9 +86,9 @@ export const apps: App[] = [
       '/apps/joa/Screenshot_20260607_170008.jpg'
     ],
     webUrl: 'https://joa.wowhit.org',
-    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/joa-v1.0.0.9/JoA.apk',
+    apkUrl: 'https://github.com/zzindori/wowhit-releases/releases/download/joa-v1.0.1.10/JoA.apk',
     purchaseUrl: 'https://smartstore.naver.com/wowhit/products/13625209650',
-    version: '1.0.0+9',
+    version: '1.0.1+10',
     platformNotice: '웹앱은 생성 이미지를 브라우저에만 저장합니다. iOS(Safari)는 7일간 미접속 시 데이터가 자동 삭제되니 반드시 "홈 화면에 추가"로 실행하세요. Android는 데이터 보존을 위해 APK 직접 설치를 권장합니다.'
   },
   {

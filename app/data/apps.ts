@@ -11,6 +11,7 @@ export interface App {
   androidUrl?: string
   iosUrl?: string
   webUrl?: string
+  webLabel?: string
   apkUrl?: string
   purchaseUrl?: string
   purchaseLabel?: string
@@ -520,6 +521,39 @@ export const apps: App[] = [
     screenshots: ['/apps/sniper/screen1.webp', '/apps/sniper/screen2.webp', '/apps/sniper/screen3.webp', '/apps/sniper/screen4.webp'],
     pricingModel: 'free',
     webUrl: 'https://wowhit.org/games/sniper/'
+  },
+  {
+    slug: 'kmway-hw',
+    name: 'KMWay',
+    category: 'other',
+    description: '키보드·마우스 하나로 PC 두 대와 폰을 버튼 한 번에 오가는 직접 만든 하드웨어. 프로그램 설치 없이 상자 하나가 다 해요 (시제품 · 매일 쓰는 중)',
+    longDescription: `책상 위 PC 두 대와 폰을 키보드·마우스 하나로 쓰려고 직접 만든 상자예요. 읽기는 '키마웨이'.
+
+🔒 설치할 것 없음
+• PC에는 그냥 USB 키보드·마우스가 꽂힌 것처럼 보여요. 프로그램 설치가 막힌 PC에서도 돼요.
+
+🖥️ 모니터는 그대로
+• 화면은 안 바꾸고 키보드·마우스만 옮겨요. PC마다 자기 모니터를 그대로 쓰는 책상에 맞춘 것 — 그래서 KVM에서 V(영상)를 뺀 KM이에요.
+
+📱 폰까지 하나로
+• PC 두 대에 더해 폰도 블루투스 키보드·마우스로 이어요.
+
+🖱️ 쓰는 법
+• 마우스 옆 버튼: 뒤로 = PC A ↔ PC B, 앞으로 = 폰으로 갔다 돌아오기.
+• 키보드 Scroll Lock 두 번 = 폰으로 / 다시 두 번 = 원래 PC로.
+• 작은 OLED 화면에 지금 입력이 가는 곳이 보여요. 화면보호기 막기(마우스 살짝 흔들기)도 켜고 끌 수 있어요.
+
+🔧 안에 든 것
+• ESP32-S3(두뇌)가 USB 허브로 키보드·마우스를 받고, Raspberry Pi Pico 두 개가 각 PC에 키보드·마우스인 척 이어져요. 폰은 ESP32-S3의 블루투스로.
+• 만능기판 시제품 → 3D 프린트 케이스 → 직접 그린 회로도·캐리어 기판(PCB)까지. 코딩은 AI(Claude Code), 방향·납땜·시험은 직접.
+
+남은 숙제: Shift·Ctrl 누른 채 빠른 입력에서 가끔 수정키가 꼬이는 것(다음 하드웨어에서), 모니터 셋 나눠 쓰기, OLED 화면 새로. 개인이 만든 시제품이라 아직 팔지 않아요.`,
+    platform: 'Hardware (ESP32-S3 · Pico)',
+    iconUrl: '/apps/kmway/icon.png',
+    screenshots: ['/apps/kmway/case.webp', '/apps/kmway/proto.webp', '/apps/kmway/pcb.webp', '/apps/kmway/schematic.webp'],
+    pricingModel: 'free',
+    webUrl: 'https://wowhit.org/kmway/',
+    webLabel: '소개 페이지'
   },
   {
     slug: 'jjway',

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KMWay 키마웨이 — 키보드·마우스 하나로 PC 2대 + 폰</title>
+<meta name="description" content="프로그램 설치 없이, 키보드·마우스 하나로 PC 두 대와 폰을 버튼 한 번에 오가는 직접 만든 하드웨어 (시제품)">
+<meta property="og:title" content="KMWay 키마웨이">
+<meta property="og:description" content="키보드·마우스 하나로 PC 2대 + 폰. 프로그램 설치 없이 하드웨어만으로.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://wowhit.org/kmway/case.webp">
+<meta name="theme-color" content="#0b0e13">
+<link rel="icon" href="/kmway/icon.png" type="image/png">
+<style>
+:root{
+  --bg:#0b0e13;--bg2:#11161e;--card:#151b24;--line:#232c39;
+  --text:#eef2f7;--sub:#9aa7b8;--muted:#6b7788;
+  --a:#38bdf8;--b:#34d399;--m:#fbbf24;--accent:#38bdf8;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;
+  padding-bottom:env(safe-area-inset-bottom)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* 위 막대 */
+.top{position:sticky;top:0;z-index:5;background:rgba(11,14,19,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.3px;text-decoration:none;font-size:17px}
+.logo img{width:30px;height:30px;border-radius:8px}
+.top .sp{flex:1}
+.back{font-size:14px;color:var(--sub);text-decoration:none;padding:9px 14px;border:1px solid var(--line);border-radius:12px;white-space:nowrap}
+.back:hover{color:var(--text);border-color:var(--sub)}
+
+/* 첫 화면 */
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--m);background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3);padding:6px 12px;border-radius:999px}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--m);box-shadow:0 0 10px var(--m)}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.12;letter-spacing:-1.5px;margin:18px 0 6px;font-weight:900}
+h1 small{display:block;font-size:.42em;letter-spacing:-.3px;color:var(--sub);font-weight:700;margin-top:10px}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--sub);margin-top:16px}
+.lead b{color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:13px;font-weight:700;padding:7px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+.chip.a{color:var(--a)}.chip.b{color:var(--b)}.chip.m{color:var(--m)}
+.hero-img{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(56,189,248,.35)}
+.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-img figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;color:#fff;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:8px}
+
+section{padding:48px 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(24px,3.6vw,32px);letter-spacing:-.8px;line-height:1.3;margin:8px 0 10px;font-weight:850}
+.sec-sub{color:var(--sub);max-width:640px}
+
+/* 차별점 */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.card .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.card h3{font-size:18px;letter-spacing:-.3px;margin-bottom:6px}
+.card p{color:var(--sub);font-size:15px}
+
+/* 연결 그림 */
+.flow{margin-top:26px;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:26px 18px;display:grid;grid-template-columns:1fr auto 1.2fr auto 1fr;gap:10px;align-items:center}
+.node{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.node .t{font-weight:800;font-size:15px}
+.node .s{font-size:12.5px;color:var(--sub);margin-top:2px}
+.node.brain{border-color:rgba(56,189,248,.5);box-shadow:0 0 0 4px rgba(56,189,248,.08)}
+.col{display:grid;gap:10px}
+.arrow{color:var(--muted);font-size:22px;text-align:center}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.flow-note{font-size:13.5px;color:var(--sub);margin-top:12px}
+
+/* 쓰는 법 */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.how .card{display:flex;flex-direction:column;gap:6px}
+.key{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:36px;padding:0 10px;border-radius:9px;background:#1d2530;border:1px solid #2d3848;border-bottom-width:3px;font-weight:800;font-size:14px;color:var(--text);margin:0 3px 6px 0}
+
+/* 만든 과정 */
+.tl{margin-top:28px;position:relative}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.step{position:relative;padding:0 0 30px 40px}
+.step:before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.step .d{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.3px}
+.step h3{font-size:18px;margin:2px 0 4px;letter-spacing:-.3px}
+.step p{color:var(--sub);font-size:15px;max-width:640px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;max-width:720px}
+.shots figure{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.shots img{width:100%;aspect-ratio:4/5;object-fit:cover;cursor:zoom-in}
+.shots img.fit{object-fit:contain;background:#fff}
+.shots img.dark{object-fit:contain;background:#000}
+.shots figcaption{font-size:13px;color:var(--sub);padding:10px 12px}
+
+/* 숙제 */
+.todo{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.todo li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;color:var(--sub)}
+.todo li b{color:var(--text);display:block;margin-bottom:2px}
+
+/* 크게 보기 */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:20;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:92vh;max-width:96vw;border-radius:10px}
+
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:14px}
+footer a{color:var(--sub)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:36px;gap:28px}
+  .grid3,.how{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr;padding:18px}
+  .arrow{transform:rotate(90deg);line-height:1}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .todo{grid-template-columns:1fr}
+  .shots{gap:8px}
+  .shots figcaption{font-size:12px;padding:8px 9px}
+  .top .wrap{height:52px}
+  .back{padding:8px 11px;font-size:13px}
+  section{padding:38px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="/kmway/"><img src="/kmway/icon.png" alt="">KMWay</a>
+  <div class="sp"></div>
+  <a class="back" href="/">← wowhit</a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <span class="badge"><i></i>시제품 · 직접 만들어 쓰는 중</span>
+    <h1>키보드·마우스 하나로<br>PC 2대 + 폰<small>KMWay · 키마웨이</small></h1>
+    <p class="lead">책상 위 PC 두 대와 폰을 <b>버튼 한 번</b>에 오갑니다.<br>프로그램은 하나도 설치하지 않아요 — <b>상자 하나가 다 합니다.</b></p>
+    <div class="chips">
+      <span class="chip a">● PC A</span><span class="chip b">● PC B</span><span class="chip m">● 폰 (블루투스)</span>
+    </div>
+  </div>
+  <figure class="hero-img">
+    <img src="/kmway/case.webp" alt="3D 프린트 케이스에 들어간 KMWay — ESP32-S3, Raspberry Pi Pico 2개, USB 허브" width="1050" height="1400">
+    <figcaption>3D 프린트 케이스에 넣은 모습 (2026.09)</figcaption>
+  </figure>
+</div>
+
+<section><div class="wrap">
+  <p class="eyebrow">Why</p>
+  <h2>왜 직접 만들었나</h2>
+  <p class="sec-sub">파는 KVM 스위치는 대부분 모니터 한 대를 같이 바꾸는 물건이고, 키보드·마우스 공유 프로그램은 설치가 막힌 PC에선 못 씁니다. 그래서 셋을 다 되게 만들었어요.</p>
+  <div class="grid3">
+    <div class="card">
+      <div class="ic" style="background:rgba(56,189,248,.12)">🔒</div>
+      <h3>설치할 것 없음</h3>
+      <p>PC에는 그냥 키보드·마우스가 꽂힌 것처럼 보여요. 보안 때문에 프로그램 설치가 막힌 PC에서도 됩니다.</p>
+    </div>
+    <div class="card">
+      <div class="ic" style="background:rgba(52,211,153,.12)">🖥️</div>
+      <h3>모니터는 그대로</h3>
+      <p>화면은 안 바꾸고 키보드·마우스만 옮겨요. PC마다 자기 모니터를 그대로 쓰는 책상에 맞춘 것 — 그래서 KVM에서 V(Video)를 뺀 <b style="color:var(--text)">KM</b>입니다.</p>
+    </div>
+    <div class="card">
+      <div class="ic" style="background:rgba(251,191,36,.12)">📱</div>
+      <h3>폰까지 하나로</h3>
+      <p>PC 두 대에 더해 폰도 블루투스 키보드·마우스로 이어요. PC 2대 + 폰을 같은 입력장치로 오가는 제품은 찾지 못했어요.</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">How it works</p>
+  <h2>안에서 일어나는 일</h2>
+  <p class="sec-sub">진짜 키보드·마우스는 상자에 꽂고, 상자가 지금 고른 곳으로만 입력을 보내요.</p>
+  <div class="flow" role="img" aria-label="키보드와 마우스가 ESP32-S3로 들어가고, Pico 두 개를 거쳐 PC A와 PC B로, 블루투스로 폰으로 갑니다">
+    <div class="col">
+      <div class="node"><div class="t">⌨️ 키보드</div><div class="s">평소 쓰던 USB</div></div>
+      <div class="node"><div class="t">🖱️ 마우스</div><div class="s">무선 수신기도 OK</div></div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="node brain">
+      <div class="t">ESP32-S3 (두뇌)</div>
+      <div class="s">USB 허브로 키보드·마우스를 받고<br>지금 고른 곳으로 보냄 · OLED에 표시</div>
+    </div>
+    <div class="arrow">→</div>
+    <div class="col">
+      <div class="node"><div class="t"><span class="dot" style="background:var(--a)"></span>Pico → PC A</div><div class="s">USB 키보드·마우스인 척</div></div>
+      <div class="node"><div class="t"><span class="dot" style="background:var(--b)"></span>Pico → PC B</div><div class="s">USB 키보드·마우스인 척</div></div>
+      <div class="node"><div class="t"><span class="dot" style="background:var(--m)"></span>블루투스 → 폰</div><div class="s">블루투스 키보드·마우스</div></div>
+    </div>
+  </div>
+  <p class="flow-note">부품: ESP32-S3 · Raspberry Pi Pico ×2 · GL850G USB 허브 · 0.96인치 OLED · 직접 설계한 캐리어 기판 · 3D 프린트 케이스</p>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Use</p>
+  <h2>이렇게 써요</h2>
+  <div class="how">
+    <div class="card">
+      <div><span class="key">◀</span><span class="key">▶</span></div>
+      <h3>마우스 옆 버튼</h3>
+      <p>뒤로 버튼은 PC A ↔ PC B, 앞으로 버튼은 폰으로 갔다가 돌아오기. 평소 안 쓰는 버튼을 전환 버튼으로 바꿨어요.</p>
+    </div>
+    <div class="card">
+      <div><span class="key">Scroll Lock</span><span class="key">×2</span></div>
+      <h3>키보드로 폰 전환</h3>
+      <p>Scroll Lock을 두 번 누르면 폰으로, 다시 두 번이면 원래 PC로. 이 키는 PC에 전달되지 않아요.</p>
+    </div>
+    <div class="card">
+      <div><span class="key">PC A</span><span class="key">MOBILE</span></div>
+      <h3>지금 어디인지 화면에</h3>
+      <p>작은 OLED에 지금 입력이 가는 곳과 키보드·마우스 움직임이 보여요. 화면보호기 막기(마우스 살짝 흔들기)도 켜고 끌 수 있어요.</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Story</p>
+  <h2>만든 과정</h2>
+  <p class="sec-sub">코딩은 AI(Claude Code)에게 맡기고 방향·납땜·시험은 제가. 회사 책상에서 매일 쓰면서 고쳐 나가고 있어요.</p>
+  <div class="tl">
+    <div class="step">
+      <div class="d">2026.08</div>
+      <h3>부품 고르고 구조 정하기</h3>
+      <p>처음엔 USB 호스트 칩(MAX3421E)을 따로 붙였다가, ESP32-S3가 가진 USB 기능으로 바꿔 부품을 줄였어요. 화면보호기 막기(지글러)도 따로 만들지 않고 이 상자에 넣기로.</p>
+    </div>
+    <div class="step">
+      <div class="d">2026.09.03</div>
+      <h3>만능기판 시제품</h3>
+      <p>나무판 위 만능기판에 ESP32-S3, Pico 두 개, USB 허브를 올려 처음으로 PC·폰 전환이 됐어요. OLED에 MOBILE이 뜬 순간.</p>
+      <div class="shots">
+        <figure><img src="/kmway/proto.webp" alt="만능기판 시제품, OLED에 MOBILE 표시" loading="lazy" width="1050" height="1400"><figcaption>만능기판 시제품 — 폰으로 전환된 상태</figcaption></figure>
+        <figure><img src="/kmway/case.webp" alt="3D 프린트 케이스에 들어간 모습" loading="lazy" width="1050" height="1400"><figcaption>9/12 — 3D 프린트 케이스에 정리</figcaption></figure>
+      </div>
+    </div>
+    <div class="step">
+      <div class="d">2026.09 중순</div>
+      <h3>매일 쓰면서 버그 잡기</h3>
+      <p>폰에 다시 연결하면 입력이 안 먹히던 문제(블루투스 라이브러리 버그까지 내려가서 고침), 한영키, 폰 스크롤, 페어링 시간 초과, 전원 흔들림 리셋 등을 실제로 쓰면서 하나씩 고쳤어요.</p>
+    </div>
+    <div class="step">
+      <div class="d">2026.09.14</div>
+      <h3>전용 기판(PCB) 설계</h3>
+      <p>만능기판 배선을 회로도로 옮기고, 부품이 꽂히는 캐리어 기판을 그렸어요. 9월 19일에 기판을 받아 조립했습니다.</p>
+      <div class="shots">
+        <figure><img class="fit" src="/kmway/schematic.webp" alt="KMWay 회로도" loading="lazy" width="1325" height="1400"><figcaption>회로도 — ESP32-S3 · Pico 2개 · 허브 · OLED</figcaption></figure>
+        <figure><img class="dark" src="/kmway/pcb.webp" alt="KMWay 캐리어 기판 배치도" loading="lazy" width="1119" height="1400"><figcaption>기판 배치 — 위 ESP32, 아래 Pico 두 개</figcaption></figure>
+      </div>
+    </div>
+    <div class="step">
+      <div class="d">2026.10.16</div>
+      <h3>이름: kvmWay → KMWay</h3>
+      <p>KVM이란 말이 낯설고, V(영상)는 오히려 이 기기의 장점(모니터는 그대로)과 반대라서 KM만 남겼어요. 읽기는 '키마웨이'.</p>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="eyebrow">Next</p>
+  <h2>남은 숙제</h2>
+  <ul class="todo">
+    <li><b>Shift·Ctrl 누른 채 빠른 입력</b>가끔 수정키가 꼬여요. 칩의 한계라 다음 하드웨어에서 풀 계획.</li>
+    <li><b>모니터 셋 나눠 쓰기</b>동료 요청 — 리모컨(IR) 신호로 HDMI 스위치까지 함께 바꾸기.</li>
+    <li><b>OLED 화면 새로</b>KMWay 로고와 켜진 시간 자리 정리.</li>
+    <li><b>몇 대 더 만들기</b>동료들 책상에서 먼저 써 보고, 반응이 좋으면 그다음을 생각해요.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  KMWay는 개인이 만든 시제품이라 아직 팔지 않아요. · <a href="/">wowhit에서 다른 것 보기</a>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="사진 크게 보기"><img id="lbImg" alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=document.getElementById('lbImg');
+document.querySelectorAll('.shots img,.hero-img img').forEach(im=>im.addEventListener('click',()=>{li.src=im.src;li.alt=im.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>

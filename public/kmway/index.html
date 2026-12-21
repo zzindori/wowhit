@@ -8,7 +8,7 @@
 <meta property="og:title" content="KMWay 키마웨이">
 <meta property="og:description" content="키보드·마우스 하나로 PC 2대 + 폰. 프로그램 설치 없이 하드웨어만으로.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://wowhit.org/kmway/case.webp">
+<meta property="og:image" content="https://wowhit.org/kmway/now-a.webp">
 <meta name="theme-color" content="#0b0e13">
 <link rel="icon" href="/kmway/icon.png" type="image/png">
 <style>
@@ -48,7 +48,7 @@ h1 small{display:block;font-size:.42em;letter-spacing:-.3px;color:var(--sub);fon
 .chip{font-size:13px;font-weight:700;padding:7px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
 .chip.a{color:var(--a)}.chip.b{color:var(--b)}.chip.m{color:var(--m)}
 .hero-img{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(56,189,248,.35)}
-.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-img img{width:100%;aspect-ratio:9/8;object-fit:cover}
 .hero-img figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;color:#fff;background:rgba(0,0,0,.55);padding:5px 10px;border-radius:8px}
 
 section{padding:48px 0;border-top:1px solid var(--line)}
@@ -92,6 +92,10 @@ h2{font-size:clamp(24px,3.6vw,32px);letter-spacing:-.8px;line-height:1.3;margin:
 .shots img{width:100%;aspect-ratio:4/5;object-fit:cover;cursor:zoom-in}
 .shots img.fit{object-fit:contain;background:#fff}
 .shots img.dark{object-fit:contain;background:#000}
+.shots img.wide{aspect-ratio:9/8}
+.shots.three{grid-template-columns:repeat(3,1fr);max-width:none;margin-top:22px}
+.shots.three img{aspect-ratio:9/8}
+.shots.three figcaption{font-weight:700;color:var(--text)}
 .shots figcaption{font-size:13px;color:var(--sub);padding:10px 12px}
 
 /* 숙제 */
@@ -116,6 +120,8 @@ footer a{color:var(--sub)}
 @media (max-width:560px){
   .wrap{padding:0 16px}
   .todo{grid-template-columns:1fr}
+  .shots.three{gap:6px}
+  .shots.three figcaption{font-size:11.5px;padding:7px 6px}
   .shots{gap:8px}
   .shots figcaption{font-size:12px;padding:8px 9px}
   .top .wrap{height:52px}
@@ -143,8 +149,8 @@ footer a{color:var(--sub)}
     </div>
   </div>
   <figure class="hero-img">
-    <img src="/kmway/case.webp" alt="3D 프린트 케이스에 들어간 KMWay — ESP32-S3, Raspberry Pi Pico 2개, USB 허브" width="1050" height="1400">
-    <figcaption>3D 프린트 케이스에 넣은 모습 (2026.09)</figcaption>
+    <img src="/kmway/now-a.webp" alt="책상 위 KMWay — OLED에 KMWay 로고와 PC A 표시" width="720" height="640">
+    <figcaption>지금 모습 — PC A로 입력 중 (2026.12)</figcaption>
   </figure>
 </div>
 
@@ -198,6 +204,12 @@ footer a{color:var(--sub)}
 <section><div class="wrap">
   <p class="eyebrow">Use</p>
   <h2>이렇게 써요</h2>
+  <p class="sec-sub">버튼을 누르면 화면 글자가 바로 바뀌어요. 실제로 책상에서 찍은 세 화면이에요.</p>
+  <div class="shots three">
+    <figure><img src="/kmway/now-a.webp" alt="OLED에 PC A" loading="lazy" width="720" height="640"><figcaption><span class="dot" style="background:var(--a)"></span>PC A</figcaption></figure>
+    <figure><img src="/kmway/now-b.webp" alt="OLED에 PC B" loading="lazy" width="720" height="640"><figcaption><span class="dot" style="background:var(--b)"></span>PC B</figcaption></figure>
+    <figure><img src="/kmway/now-bt.webp" alt="OLED에 블루투스 — 폰에 연결됨" loading="lazy" width="720" height="640"><figcaption><span class="dot" style="background:var(--m)"></span>폰 (블루투스)</figcaption></figure>
+  </div>
   <div class="how">
     <div class="card">
       <div><span class="key">◀</span><span class="key">▶</span></div>
@@ -210,9 +222,9 @@ footer a{color:var(--sub)}
       <p>Scroll Lock을 두 번 누르면 폰으로, 다시 두 번이면 원래 PC로. 이 키는 PC에 전달되지 않아요.</p>
     </div>
     <div class="card">
-      <div><span class="key">PC A</span><span class="key">MOBILE</span></div>
+      <div><span class="key">PC A</span><span class="key">PC B</span><span class="key">블루투스</span></div>
       <h3>지금 어디인지 화면에</h3>
-      <p>작은 OLED에 지금 입력이 가는 곳과 키보드·마우스 움직임이 보여요. 화면보호기 막기(마우스 살짝 흔들기)도 켜고 끌 수 있어요.</p>
+      <p>작은 OLED에 지금 입력이 가는 곳이 크게, 폰은 연결됨·접속중까지 보여요. 화면보호기 막기(마우스 살짝 흔들기)도 켜고 끌 수 있어요.</p>
     </div>
   </div>
 </div></section>
@@ -233,7 +245,15 @@ footer a{color:var(--sub)}
       <p>나무판 위 만능기판에 ESP32-S3, Pico 두 개, USB 허브를 올려 처음으로 PC·폰 전환이 됐어요. OLED에 MOBILE이 뜬 순간.</p>
       <div class="shots">
         <figure><img src="/kmway/proto.webp" alt="만능기판 시제품, OLED에 MOBILE 표시" loading="lazy" width="1050" height="1400"><figcaption>만능기판 시제품 — 폰으로 전환된 상태</figcaption></figure>
-        <figure><img src="/kmway/case.webp" alt="3D 프린트 케이스에 들어간 모습" loading="lazy" width="1050" height="1400"><figcaption>9/12 — 3D 프린트 케이스에 정리</figcaption></figure>
+      </div>
+    </div>
+    <div class="step">
+      <div class="d">2026.09.08</div>
+      <h3>케이스에 넣어 책상으로</h3>
+      <p>3D 프린터로 뽑은 검은 케이스에 넣고 회사 책상에서 매일 쓰기 시작했어요. 이때 OLED엔 아직 옛 이름 kvmWay.</p>
+      <div class="shots">
+        <figure><img class="wide" src="/kmway/old-b.webp" alt="케이스에 든 kvmWay, OLED에 PC B" loading="lazy" width="720" height="640"><figcaption>9/8 — 책상 위 첫 케이스</figcaption></figure>
+        <figure><img src="/kmway/case.webp" alt="케이스 속 ESP32-S3와 Pico 두 개" loading="lazy" width="1050" height="1400"><figcaption>9/12 — 케이스 속</figcaption></figure>
       </div>
     </div>
     <div class="step">
@@ -255,6 +275,15 @@ footer a{color:var(--sub)}
       <h3>이름: kvmWay → KMWay</h3>
       <p>KVM이란 말이 낯설고, V(영상)는 오히려 이 기기의 장점(모니터는 그대로)과 반대라서 KM만 남겼어요. 읽기는 '키마웨이'.</p>
     </div>
+    <div class="step">
+      <div class="d">2026.12 · 지금</div>
+      <h3>새 화면, 쉬지 않고 동작 중</h3>
+      <p>OLED 맨 위에 KMWay 로고와 상태 아이콘, 가운데엔 지금 대상이 크게. 오른쪽의 '정상'은 마지막으로 켜진 이유예요(전원을 넣어 켜짐 — 오류로 다시 켜졌다면 '먹통'·'전압'처럼 바뀌어 바로 알 수 있게). 아래는 켜진 시간 — 사진 찍은 날 <b style="color:var(--text)">11일 5시간째 한 번도 안 꺼지고</b> 일하고 있었어요.</p>
+      <div class="shots">
+        <figure><img class="wide" src="/kmway/oled-a.webp" alt="OLED 가까이 — KMWay 로고, PC A, 정상, 켜진 시간" loading="lazy" width="720" height="640"><figcaption>KMWay 로고 · PC A · 정상 · 켜진 시간</figcaption></figure>
+        <figure><img class="wide" src="/kmway/oled-bt.webp" alt="OLED 가까이 — 연결됨, 블루투스" loading="lazy" width="720" height="640"><figcaption>폰 연결됨 · 블루투스</figcaption></figure>
+      </div>
+    </div>
   </div>
 </div></section>
 
@@ -263,8 +292,7 @@ footer a{color:var(--sub)}
   <h2>남은 숙제</h2>
   <ul class="todo">
     <li><b>Shift·Ctrl 누른 채 빠른 입력</b>가끔 수정키가 꼬여요. 칩의 한계라 다음 하드웨어에서 풀 계획.</li>
-    <li><b>모니터 셋 나눠 쓰기</b>동료 요청 — 리모컨(IR) 신호로 HDMI 스위치까지 함께 바꾸기.</li>
-    <li><b>OLED 화면 새로</b>KMWay 로고와 켜진 시간 자리 정리.</li>
+    <li><b>모니터 셋 나눠 쓰기</b>동료 요청 — 보조 모니터 하나를 두 PC가 같이 쓰게. 시험판은 만들었고(화면의 M1), HDMI 스위치를 리모컨(IR) 신호로 바꾸는 방식으로 다시 만들 계획.</li>
     <li><b>몇 대 더 만들기</b>동료들 책상에서 먼저 써 보고, 반응이 좋으면 그다음을 생각해요.</li>
   </ul>
 </div></section>

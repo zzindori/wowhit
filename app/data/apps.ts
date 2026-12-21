@@ -541,16 +541,17 @@ export const apps: App[] = [
 🖱️ 쓰는 법
 • 마우스 옆 버튼: 뒤로 = PC A ↔ PC B, 앞으로 = 폰으로 갔다 돌아오기.
 • 키보드 Scroll Lock 두 번 = 폰으로 / 다시 두 번 = 원래 PC로.
-• 작은 OLED 화면에 지금 입력이 가는 곳이 보여요. 화면보호기 막기(마우스 살짝 흔들기)도 켜고 끌 수 있어요.
+• 작은 OLED 화면에 지금 입력이 가는 곳(PC A·PC B·블루투스)이 크게, 폰은 연결 상태까지 보여요. 마지막으로 켜진 이유('정상' 등)와 켜진 시간도 — 사진 찍은 날 11일 넘게 한 번도 안 꺼지고 동작 중이었어요.
+• 화면보호기 막기(마우스 살짝 흔들기)도 켜고 끌 수 있어요.
 
 🔧 안에 든 것
 • ESP32-S3(두뇌)가 USB 허브로 키보드·마우스를 받고, Raspberry Pi Pico 두 개가 각 PC에 키보드·마우스인 척 이어져요. 폰은 ESP32-S3의 블루투스로.
 • 만능기판 시제품 → 3D 프린트 케이스 → 직접 그린 회로도·캐리어 기판(PCB)까지. 코딩은 AI(Claude Code), 방향·납땜·시험은 직접.
 
-남은 숙제: Shift·Ctrl 누른 채 빠른 입력에서 가끔 수정키가 꼬이는 것(다음 하드웨어에서), 모니터 셋 나눠 쓰기, OLED 화면 새로. 개인이 만든 시제품이라 아직 팔지 않아요.`,
+남은 숙제: Shift·Ctrl 누른 채 빠른 입력에서 가끔 수정키가 꼬이는 것(다음 하드웨어에서), 보조 모니터 하나를 두 PC가 같이 쓰기(시험판 있음, 리모컨 신호 방식으로 다시). 개인이 만든 시제품이라 아직 팔지 않아요.`,
     platform: 'Hardware (ESP32-S3 · Pico)',
     iconUrl: '/apps/kmway/icon.png',
-    screenshots: ['/apps/kmway/case.webp', '/apps/kmway/proto.webp', '/apps/kmway/pcb.webp', '/apps/kmway/schematic.webp'],
+    screenshots: ['/apps/kmway/now-a.webp', '/apps/kmway/oled-a.webp', '/apps/kmway/oled-bt.webp', '/apps/kmway/proto.webp', '/apps/kmway/case.webp', '/apps/kmway/pcb.webp', '/apps/kmway/schematic.webp'],
     pricingModel: 'free',
     webUrl: 'https://wowhit.org/kmway/',
     webLabel: '소개 페이지'
